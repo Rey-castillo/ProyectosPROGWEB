@@ -1,47 +1,51 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-        <title>Proyecto uno</title>
-
-        <link rel="stylesheet" href="estilo.css">
-    </head>
-    <div class="container">
-        <h1>Suma de dos numeros</h1>
-        <p id="texto"></p>
-  
-        <form action="">
-            <div class="from-grup">
-                <label for="numero1">Numero 1</label>
-                <input type="text" id="numero1" name="numero1" autocomplete="off"/>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../img/ori.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../comun.css?v=1">
+    <title>Suma de dos números | Rey Castillo</title>
+</head>
+<body>
+    <nav class="barra">
+        <a href="../../index.html#escolares">&larr; Volver al portafolio</a>
+        <span>Proyecto escolar</span>
+    </nav>
+    <main class="contenedor">
+        <section class="tarjeta">
+            <h1>Suma de dos números</h1>
+            <p class="descripcion" id="texto"></p>
+            <form id="formulario">
+                <div class="fila">
+                    <div class="campo">
+                        <label for="numero1">Número 1</label>
+                        <input type="number" step="any" id="numero1" autocomplete="off" required>
+                    </div>
+                    <div class="campo">
+                        <label for="numero2">Número 2</label>
+                        <input type="number" step="any" id="numero2" autocomplete="off" required>
+                    </div>
+                </div>
+                <button class="btn btn-completo" type="submit">Sumar</button>
+            </form>
+            <div class="resultado" id="caja">
+                <small>Resultado</small>
+                <strong id="resultado">—</strong>
             </div>
-            <div class="from-grup">
-                <label for="numero2">Numero 2</label>
-                <input type="text" id="numero2" name="numero2" autocomplete="off"/>
-            </div>
-            <button class="btn" id="btn-enviar">Aceptar</button>
-        </form>
-        <span>resultado</span>
-        <span id="resultado"></span> 
-    </div>
-       
-        <script type="text/javascript">
-            const p=document.getElementById("texto");
-            p.innerHTML = "Prigrama en HTML para sumar dos numeros";
-
-            const btn = document.getElementById("btn-enviar");
-            btn.addEventListener("click", (e) => {                    e.preventDefault();
-                const numero1 = document.getElementById("numero1");
-                const numero2 = document.getElementById("numero2");
-                var resultado = parseInt(numero1.value) + parseInt(numero2.value);
-                    
-                const res = document.getElementById("resultado");
-                res.innerHTML = resultado;
-            });
-        </script>
-   
+        </section>
+    </main>
+    <script>
+        document.getElementById("texto").textContent = "Programa en JavaScript que suma dos números.";
+        document.getElementById("formulario").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const n1 = parseFloat(document.getElementById("numero1").value);
+            const n2 = parseFloat(document.getElementById("numero2").value);
+            document.getElementById("resultado").textContent = +(n1 + n2).toFixed(10);
+        });
+    </script>
+</body>
 </html>

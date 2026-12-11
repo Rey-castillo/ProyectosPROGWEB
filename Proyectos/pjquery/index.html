@@ -1,32 +1,57 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="estilo.css"/>
-        <title>JQuery</title>
-    </head>
-    <body>
-        <h7>Jquery 1</h7>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../img/ori.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../comun.css?v=1">
+    <title>Ejemplo de jQuery | Rey Castillo</title>
+</head>
+<body>
+    <nav class="barra">
+        <a href="../../index.html#escolares">&larr; Volver al portafolio</a>
+        <span>Proyecto escolar</span>
+    </nav>
+    <main class="contenedor">
+        <section class="tarjeta">
+            <h1>Eventos con jQuery</h1>
+            <p class="descripcion">Lee un nombre y lo muestra en una alerta o dentro de la página.</p>
+            <div class="campo">
+                <label for="saludoNombre">Tu nombre</label>
+                <input type="text" id="saludoNombre" autocomplete="off">
+            </div>
+            <div class="fila">
+                <button class="btn" id="btn1" type="button">Saludar con alerta</button>
+                <button class="btn btn-sec" id="btn2" type="button">Mostrar en la página</button>
+            </div>
+            <div class="resultado">
+                <small>Mensaje</small>
+                <strong id="mensaje" style="font-size:28px">—</strong>
+            </div>
+        </section>
 
-        <input type="text" name="nombre" id="nombre"/>
-        <button id="btn1">Saludos</button>
-        <h2 id="mensaje">-----</h2>
-        <button id="btn2">mensaje</button>
-
-
-        <h1>Validacion de formunario</h1>
-        <form action="" id="form1" method="GET">
-            <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" />
-            <label for="edad">Edad</label>
-            <input type="text" id="edad" name="edad" />
-            <input type="submit" value="Enviar"/>
-        </form>
-        <script src="js/jquery.js"></script>
-        <script src="js/validacion/jquery.validate.min.js"></script>
-        <script src="js/validacion/localization/messages_es.min.js"></script>
-        <script src="js/main.js"></script>
-    </body>
+        <section class="tarjeta">
+            <h2>Validación de formulario</h2>
+            <p class="descripcion">Validación con el plugin jQuery Validate y mensajes en español.</p>
+            <form id="form1" method="get">
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre">
+                </div>
+                <div class="campo">
+                    <label for="edad">Edad</label>
+                    <input type="text" id="edad" name="edad">
+                </div>
+                <button class="btn btn-completo" type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <script src="js/jquery.js"></script>
+    <script src="js/validacion/jquery.validate.min.js"></script>
+    <script src="js/validacion/localization/messages_es.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
 </html>

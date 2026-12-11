@@ -1,19 +1,34 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="estilo.css">
-        <title>Buscador</title>
-    </head>
-    <body>
-        <form action="https://google.com/search" method="get">
-            <label for="">Buscar: </label>
-            <input type="texto" id="q" name="q" />
-            <input type="submit" value="buscar" />
-        </form>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../img/ori.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../comun.css?v=1">
+    <title>Buscador | Rey Castillo</title>
+</head>
+<body>
+    <nav class="barra">
+        <a href="../../index.html#escolares">&larr; Volver al portafolio</a>
+        <span>Proyecto escolar</span>
+    </nav>
+    <main class="contenedor">
+        <section class="tarjeta">
+            <h1>Buscador web</h1>
+            <p class="descripcion">Formulario HTML que envía la búsqueda a Google con el método GET.</p>
+            <form action="https://www.google.com/search" method="get" target="_blank">
+                <div class="campo">
+                    <label for="q">¿Qué quieres buscar?</label>
+                    <div class="fila">
+                        <input type="search" id="q" name="q" placeholder="Escribe aquí…" required style="flex:3">
+                        <button class="btn" type="submit">Buscar</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
 </html>

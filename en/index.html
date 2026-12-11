@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Alejandro Rey Castillo Saldaña — Computer Systems Engineer. Linux server administration, networking, CCTV and web development." name="description"/>
+<title>Rey Castillo | Systems Engineer</title>
+<script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('tema'); } catch (e) {}
+            if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro';
+            document.documentElement.setAttribute('data-tema', t);
+        })();
+    </script>
+<link href="../index.html" hreflang="es" rel="alternate"/>
+<link href="../img/ori.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="../CSS/estilo.css?v=22" rel="stylesheet"/>
+</head>
+<body>
+<aside class="lateral">
+<a class="logo" href="#inicio"><img alt="Programmer illustration" src="../img/ori.svg"/></a>
+<div class="lat-acciones">
+<button aria-label="Switch to dark mode" class="accion" data-claro="Switch to light mode" data-oscuro="Switch to dark mode" id="tema" title="Light / dark mode" type="button"><span aria-hidden="true">☾</span></button>
+<a class="accion idioma-btn" href="../index.html" hreflang="es" lang="es" title="Versión en español">ES</a>
+</div>
+<button aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="menu-btn">
+            ☰
+        </button>
+<nav>
+<ul class="menu" id="menu">
+<li><a href="#inicio"><i class="fa-solid fa-house-user"></i> Home</a></li>
+<li><a href="#experiencia"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+<li><a href="#laborales"><i class="fa-solid fa-building"></i> Work projects</a></li>
+<li><a href="#habilidades"><i class="fa-solid fa-screwdriver-wrench"></i> Skills</a></li>
+<li><a href="#certificaciones"><i class="fa-solid fa-award"></i> Courses</a></li>
+<li><a href="#proyectos"><i class="fa-solid fa-diagram-project"></i> Personal projects</a></li>
+<li><a href="#escolares"><i class="fa-solid fa-code"></i> School projects</a></li>
+<li><a href="#educacion"><i class="fa-solid fa-graduation-cap"></i> Education &amp; languages</a></li>
+<li><a href="#contacto"><i class="fa-solid fa-address-card"></i> Contact</a></li>
+</ul>
+</nav>
+</aside>
+<main>
+<header class="hero" id="inicio">
+<div class="hero-grid">
+<div class="hero-texto">
+<p class="etiqueta">Computer Systems Engineer</p>
+<h1>Alejandro Rey Castillo Saldaña</h1>
+<p class="resumen">
+                Computer Systems Engineer with 5 years of experience in field IT support and infrastructure. Experienced with MikroTik networks using VLANs and WireGuard VPN, Linux servers virtualized on Proxmox, Zabbix monitoring, enterprise WiFi and CCTV systems in retail and port environments. Focused on troubleshooting, infrastructure documentation and continuous improvement of IT services.
+            </p>
+<div class="botones">
+<a class="btn" download="" href="../docs/CV_Alejandro_Castillo.pdf"><i class="fa-solid fa-file-arrow-down"></i> Download CV (Spanish)</a>
+<a class="btn btn-sec" href="#contacto"><i class="fa-solid fa-envelope"></i> Contact me</a>
+<a class="btn btn-sec" href="https://github.com/Rey-castillo" rel="noopener" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+</div>
+</div>
+<img alt="Photo of Alejandro Rey Castillo Saldaña" class="foto" height="360" src="../img/foto.jpg" width="360"/>
+</div>
+<ul class="cifras">
+<li><strong>5</strong><span>years of IT experience</span></li>
+<li><strong>+2,000</strong><span>tickets resolved with 100% SLA compliance</span></li>
+<li><strong>+1,100</strong><span>devices upgraded (CCTV, POS and telecom)</span></li>
+<li><strong>+10</strong><span>VLANs designed</span></li>
+</ul>
+</header>
+<section id="experiencia">
+<h2>Experience</h2>
+<div class="linea">
+<article class="item">
+<h3>IT Specialist</h3>
+<p class="lugar">Administración Portuaria Integral de Tamaulipas (Port Authority, API) · Dec 2025 – Present · Matamoros, Mexico</p>
+<p>Handling and resolving IT incidents at the API Matamoros offices and the Port of Matamoros, and designing and implementing the network restructuring, with a focus on the port.</p>
+<div class="area area-principal">
+<h4><i class="fa-solid fa-diagram-project"></i> Port network restructuring (design and implementation)</h4>
+<p>Moved from a flat network to one segmented into 10+ VLANs, migrating 22 cameras to HikCentral, replacing the core switch, deploying outdoor WiFi 6 and integrated monitoring, following a phased plan with prior backups and full documentation.</p>
+</div>
+<div class="areas">
+<div class="area">
+<h4><i class="fa-solid fa-network-wired"></i> Networks and links</h4>
+<ul>
+<li>Upgraded MikroTik routers (RouterOS 6 → 7) at the main office and the port office.</li>
+<li>WireGuard VPN tunnel <em>site-to-site</em> between both offices.</li>
+<li>Network redesign with VLANs (Users, Servers, IoT and CCTV) plus dedicated VLANs for cameras and radios.</li>
+<li>Taking part in the core switch migration from PLANET to Supermicro (SONiC), in progress.</li>
+<li>Configured a PLANET L3 core switch over console, working out its proprietary CLI.</li>
+<li>Point-to-point wireless links with Cambium Force 300 radios.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-wifi"></i> Port WiFi</h4>
+<ul>
+<li>Management of Cambium (cnMaestro), Grandstream and Ruijie Reyee access points.</li>
+<li>Ongoing deployment of outdoor WiFi 6 APs (Cambium) to cover the port grounds.</li>
+<li>VLAN-segmented WiFi networks for security guards and scanners.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-chart-line"></i> Monitoring</h4>
+<ul>
+<li>Zabbix 7 on RHEL: SNMP monitoring of APs, radios, printers and servers.</li>
+<li>Status and temperature dashboards, with automatic Telegram alerts.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-video"></i> CCTV</h4>
+<ul>
+<li>Management of the video surveillance system with HikCentral and NVR.</li>
+<li>Integration of new cameras and switches into the video VLAN.</li>
+<li>Decommissioned the Axxon One VMS and migrated cameras to HikCentral.</li>
+<li>Migrated the IP addressing of the dock cameras to their own VLAN.</li>
+<li>Troubleshooting camera failures down to their root cause.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-server"></i> Servers and services</h4>
+<ul>
+<li>Linux servers virtualized on Proxmox (RHEL, Rocky Linux).</li>
+<li>Repurposed a Dell PowerEdge server: secure wipe, RAID and Proxmox VE 9.</li>
+<li>Windows Server 2019 domain controller VM; Active Directory set up as a team, with my review and validation.</li>
+<li>Remote access VM with RustDesk that replaced a mini PC, without opening ports.</li>
+<li>Deployed an osTicket help desk and an internal Nextcloud.</li>
+<li>Deployed containerized services with Podman.</li>
+<li>Configured scan-to-email on Xerox multifunction printers.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-mobile-screen"></i> Development: Puerto Control</h4>
+<ul>
+<li>In-house web and Android app to monitor the port network (Python/FastAPI, Docker, SNMP).</li>
+<li>Root-cause alerts with push notifications, roles, on-call shifts and incidents.</li>
+<li>Configuration backups, PDF reports and access log.</li>
+</ul>
+</div>
+<div class="area">
+<h4><i class="fa-solid fa-file-lines"></i> Documentation and more</h4>
+<ul>
+<li>Network and infrastructure diagrams for the offices, the port and the new office under construction.</li>
+<li>Manuals, technical reports and incident reports.</li>
+<li>DJI Mavic 4 Pro drone operation for the department.</li>
+</ul>
+</div>
+</div>
+</article>
+<article class="item">
+<h3>Field Engineer — OXXO store support</h3>
+<p class="lugar">QUANTY-X (Deputy Coordinator): Dec 2021 – Mar 2025 · ICORP: Mar 2025 – Nov 2025 · Matamoros, Victoria and Tampico regions (Tamaulipas)</p>
+<ul class="logros-exp">
+<li><strong>~600</strong><span>stores served across 3 regions</span></li>
+<li><strong>+500</strong><span>CCTV system upgrades</span></li>
+<li><strong>+400</strong><span>POS upgrades</span></li>
+<li><strong>+200</strong><span>telecom equipment upgrades</span></li>
+<li><strong>+2,000</strong><span>tickets resolved with 100% SLA compliance</span></li>
+</ul>
+<p class="cobertura"><i class="fa-solid fa-map-location-dot"></i> <span><strong>Coverage:</strong> about 600 stores in total: every store in the Matamoros region, over 300 (Matamoros, Valle Hermoso and San Fernando), plus the Victoria region (Victoria, Aldama and Manuel) and the Tampico region (Tampico and Altamira), including nearby towns.</span></p>
+<ul>
+<li>On-site technical support and preventive/corrective maintenance of POS, CCTV, telecom, power (UPS, voltage regulators) and general facilities.</li>
+<li>Configuration, installation and commissioning of telecom, power, POS and CCTV equipment.</li>
+<li>System analysis and diagnostics to identify and fix hardware and software failures.</li>
+<li>Remote support (AnyDesk, RustDesk) and ticket follow-up in the help desk.</li>
+<li>Inventory management for stores and for installed and removed equipment.</li>
+<li>Prepared quotes for equipment purchase and maintenance.</li>
+<li>Coordinated the field technical team's activities as deputy coordinator.</li>
+</ul>
+</article>
+</div>
+</section>
+<section id="laborales">
+<h2>Work projects</h2>
+<p class="nota">Projects at API Tamaulipas · Port of Matamoros. Images are illustrative diagrams (in Spanish): they show no real addresses, devices or network data.</p>
+<div class="tarjetas">
+<article class="tarjeta laboral destacado">
+<div class="destacado-izq">
+<button aria-label="View diagram: Port of Matamoros network restructuring" class="captura" data-img="../img/laborales/reestructuracion.svg" data-titulo="Port of Matamoros network restructuring" type="button">
+<img alt="Illustrative diagram: port network before and after" src="../img/laborales/reestructuracion.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Organizes the whole port network: each device type lives in its own VLAN, traffic is routed by a core switch, and everything is monitored and documented.</dd></div>
+<div><dt>Why</dt><dd>The network was flat: cameras, users and servers shared one segment, a single failure affected everyone and there was no reliable inventory.</dd></div>
+<div><dt>Result</dt><dd>Less unnecessary traffic, failures isolated by zone, cameras in a single system and a foundation ready to grow without rebuilding the network.</dd></div>
+<div><dt>My role</dt><dd>Designed the plan and carried out the phases, with migrations in maintenance windows and documentation of every change.</dd></div>
+</dl>
+</div>
+<div class="destacado-texto">
+<span class="etiqueta-proy">Main project · Design and implementation</span>
+<h3>Port of Matamoros network restructuring</h3>
+<p>From a flat network to a segmented, monitored and documented one, focused on the port and integrated with the offices. Phased plan: assessment and documentation, VLAN segmentation, camera migration, core switch replacement and WiFi renewal.</p>
+<ul class="logros">
+<li><strong>10+ VLANs</strong> by function: users, servers, IoT, cameras, radios and WiFi.</li>
+<li><strong>22 dock cameras</strong> being migrated to HikCentral and their own VLAN, pole by pole so no area is left without video.</li>
+<li><strong>4 outdoor WiFi 6 APs</strong> for the port grounds and <strong>2 sites</strong> linked by VPN.</li>
+<li>Naming and addressing standard for cameras and radios, and pole switches in a redundant ring.</li>
+<li>Changes made with prior configuration backups and maintenance windows.</li>
+<li>Integrated monitoring (Zabbix and Puerto Control) and secure remote access.</li>
+<li>Technical reports, diagrams, inventory and a photo log.</li>
+</ul>
+<ul class="chips chico"><li>MikroTik</li><li>PLANET</li><li>Supermicro SONiC</li><li>VLANs</li><li>Cambium</li><li>Hikvision</li><li>HikCentral</li></ul>
+</div>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Puerto Control (in-house app)" class="captura" data-img="../img/laborales/puerto-control.svg" data-titulo="Puerto Control (in-house app)" type="button">
+<img alt="Illustrative diagram: Puerto Control (in-house app)" loading="lazy" src="../img/laborales/puerto-control.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Puerto Control (in-house app)</h3>
+<p>Web and Android app I developed to monitor and operate the port network: status of cameras, radios, APs and switches over SNMP, root-cause alerts with push notifications, roles and on-call shifts, incidents, configuration backups, PDF reports and access log.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Checks cameras, radios, APs and switches via SNMP and ping, groups failures by root cause and notifies the on-call person's phone.</dd></div>
+<div><dt>Why</dt><dd>Outages were found late, when someone reported missing video or internet, and there was no incident history.</dd></div>
+<div><dt>Result</dt><dd>Alerts within minutes, fewer duplicate alerts, incident history, configuration backups and PDF reports for management.</dd></div>
+<div><dt>My role</dt><dd>End-to-end development: backend, web interface, Android app, Docker deployment and testing.</dd></div>
+</dl>
+<ul class="chips chico"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Docker</li><li>PWA</li><li>Android</li><li>SNMP</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Repurposed server: Proxmox + Active Directory" class="captura" data-img="../img/laborales/active-directory.svg" data-titulo="Repurposed server: Proxmox + Active Directory" type="button">
+<img alt="Illustrative diagram: Repurposed server: Proxmox + Active Directory" loading="lazy" src="../img/laborales/active-directory.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Repurposed server: Proxmox + Active Directory</h3>
+<p>Decommissioned the Axxon One VMS and securely wiped a Dell PowerEdge; reconfigured RAID and reinstalled it as a Proxmox VE 9 host running the Windows Server 2019 domain controller VM. Active Directory was set up together with a colleague, with my review and validation. Documented in a photo log.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>A single physical server runs several virtual machines, including the domain controller that centralizes users, computers and DNS.</dd></div>
+<div><dt>Why</dt><dd>The old VMS server became idle once cameras moved to HikCentral, and the organization needed a central directory.</dd></div>
+<div><dt>Result</dt><dd>Existing hardware was reused instead of buying new, with data and backups on separate RAID arrays and remote management.</dd></div>
+<div><dt>My role</dt><dd>Secure wipe, RAID setup, Proxmox and VM installation; AD was set up as a team and I reviewed and validated it.</dd></div>
+</dl>
+<ul class="chips chico"><li>Proxmox VE 9</li><li>Windows Server</li><li>Active Directory</li><li>DNS</li><li>iDRAC</li><li>RAID</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Remote access with a VM and RustDesk" class="captura" data-img="../img/laborales/acceso-remoto.svg" data-titulo="Remote access with a VM and RustDesk" type="button">
+<img alt="Illustrative diagram: Remote access with a VM and RustDesk" loading="lazy" src="../img/laborales/acceso-remoto.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Remote access with a VM and RustDesk</h3>
+<p>Windows VM on Proxmox with RustDesk to manage the port network from anywhere, without opening ports (it works behind the CGNAT satellite link). It replaced a physical mini PC; a Tailscale subnet router was also evaluated.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>A VM on the port server is always reachable via RustDesk; from it you can reach routers, switches, cameras and Proxmox.</dd></div>
+<div><dt>Why</dt><dd>The satellite link doesn't accept inbound connections, and access depended on an extra physical mini PC.</dd></div>
+<div><dt>Result</dt><dd>Remote support without opening ports or touching the router, one less physical device and quick access from PC or phone.</dd></div>
+<div><dt>My role</dt><dd>Evaluated options (Tailscale vs. RustDesk), built the VM and planned the mini PC's retirement.</dd></div>
+</dl>
+<ul class="chips chico"><li>Proxmox</li><li>RustDesk</li><li>Tailscale</li><li>CGNAT</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Office interconnection" class="captura" data-img="../img/laborales/wireguard.svg" data-titulo="Office interconnection" type="button">
+<img alt="Illustrative diagram: Office interconnection" loading="lazy" src="../img/laborales/wireguard.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Office interconnection</h3>
+<p>Site-to-site WireGuard VPN tunnel between the main office and the port office, upgrading the MikroTik routers from RouterOS 6 to 7.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Joins the main office and port networks through an encrypted tunnel, as if they were one private network.</dd></div>
+<div><dt>Why</dt><dd>The sites were isolated: managing devices at the other site meant going there or using remote desktop.</dd></div>
+<div><dt>Result</dt><dd>Centralized management from either site and a foundation for secure remote access.</dd></div>
+<div><dt>My role</dt><dd>Upgraded the routers to RouterOS 7, configured the tunnel and tested connectivity.</dd></div>
+</dl>
+<ul class="chips chico"><li>MikroTik</li><li>RouterOS 7</li><li>WireGuard</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Network segmentation with VLANs" class="captura" data-img="../img/laborales/vlans.svg" data-titulo="Network segmentation with VLANs" type="button">
+<img alt="Illustrative diagram: Network segmentation with VLANs" loading="lazy" src="../img/laborales/vlans.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Network segmentation with VLANs</h3>
+<p>Network redesign into Users, Servers, IoT and CCTV VLANs, plus dedicated VLANs for cameras and microwave radios with their gateway on the core switch and a trunk to the fiber switch.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Splits the network into segments by function, each with its own access rules.</dd></div>
+<div><dt>Why</dt><dd>Letting a user or IoT device reach cameras or servers is a security risk and creates unnecessary traffic.</dd></div>
+<div><dt>Result</dt><dd>Users isolated from servers, IoT and CCTV; cameras and radios on their own network, easier to troubleshoot.</dd></div>
+<div><dt>My role</dt><dd>Designed the VLAN scheme and applied it on routers, the core switch and pole switches.</dd></div>
+</dl>
+<ul class="chips chico"><li>VLANs</li><li>MikroTik</li><li>PLANET L3</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Outdoor port WiFi" class="captura" data-img="../img/laborales/wifi.svg" data-titulo="Outdoor port WiFi" type="button">
+<img alt="Illustrative diagram: Outdoor port WiFi" loading="lazy" src="../img/laborales/wifi.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Outdoor port WiFi</h3>
+<p>Management and deployment of outdoor WiFi 6 access points, VLAN networks for guards and scanners, and point-to-point wireless links.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Provides wireless coverage of the port grounds with outdoor APs and separate networks for guards and scanners.</dd></div>
+<div><dt>Why</dt><dd>Security staff and scanners need a stable connection in the yards and on the dock, far from the office.</dd></div>
+<div><dt>Result</dt><dd>WiFi networks separated by use, point-to-point links for distant areas and monitored devices.</dd></div>
+<div><dt>My role</dt><dd>Configured and maintained APs and radios, diagnosed alarms and deployed the new APs.</dd></div>
+</dl>
+<ul class="chips chico"><li>Cambium</li><li>Ruijie</li><li>Grandstream</li><li>PtP</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Monitoring with Zabbix" class="captura" data-img="../img/laborales/zabbix.svg" data-titulo="Monitoring with Zabbix" type="button">
+<img alt="Illustrative diagram: Monitoring with Zabbix" loading="lazy" src="../img/laborales/zabbix.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Monitoring with Zabbix</h3>
+<p>SNMP monitoring of APs, radios, printers and servers, with status and temperature dashboards and automatic Telegram alerts.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Regularly polls the status of APs, radios, printers and servers and shows everything on dashboards with alerts.</dd></div>
+<div><dt>Why</dt><dd>Without monitoring, issues like a down AP, an overheating server or a printer out of toner were only found through complaints.</dd></div>
+<div><dt>Result</dt><dd>Status and temperature dashboards and automatic Telegram alerts to the IT team.</dd></div>
+<div><dt>My role</dt><dd>Configured SNMP hosts, templates, triggers, dashboards and the Telegram integration.</dd></div>
+</dl>
+<ul class="chips chico"><li>Zabbix 7</li><li>SNMP</li><li>RHEL</li><li>Telegram</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Video surveillance (CCTV)" class="captura" data-img="../img/laborales/cctv.svg" data-titulo="Video surveillance (CCTV)" type="button">
+<img alt="Illustrative diagram: Video surveillance (CCTV)" loading="lazy" src="../img/laborales/cctv.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Video surveillance (CCTV)</h3>
+<p>Management of the camera system with HikCentral and NVR, integration of new cameras into the video VLAN, IP re-addressing of the dock cameras and troubleshooting.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Manages the port's cameras from a single video system, with recording and an isolated network.</dd></div>
+<div><dt>Why</dt><dd>There were two video platforms and cameras on a shared network, which complicated operation and support.</dd></div>
+<div><dt>Result</dt><dd>A single VMS, new cameras integrated and failures traced to their cause (power, network or device).</dd></div>
+<div><dt>My role</dt><dd>Decommissioned the old VMS, added cameras and switches, migrated addressing and troubleshot issues.</dd></div>
+</dl>
+<ul class="chips chico"><li>HikCentral</li><li>NVR</li><li>PoE</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Help desk and internal cloud" class="captura" data-img="../img/laborales/servicios.svg" data-titulo="Help desk and internal cloud" type="button">
+<img alt="Illustrative diagram: Help desk and internal cloud" loading="lazy" src="../img/laborales/servicios.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Help desk and internal cloud</h3>
+<p>Deployed osTicket for incident tracking and Nextcloud as an internal cloud, on servers virtualized in Proxmox.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Users open support tickets with tracking and email replies, and store files in an internal cloud.</dd></div>
+<div><dt>Why</dt><dd>Requests came by phone or in person with no record, and files were shared through external services.</dd></div>
+<div><dt>Result</dt><dd>Request history, measurable response times and files kept inside the organization's network.</dd></div>
+<div><dt>My role</dt><dd>Installed and configured osTicket and Nextcloud on Linux, email, scheduled tasks and a user manual.</dd></div>
+</dl>
+<ul class="chips chico"><li>Proxmox</li><li>osTicket</li><li>Nextcloud</li></ul>
+</article>
+</div>
+</section>
+<section id="habilidades">
+<h2>Skills</h2>
+<div class="grupos">
+<div class="grupo">
+<h3><i class="fa-brands fa-linux"></i> Servers and virtualization</h3>
+<ul class="chips">
+<li>Linux</li><li>RHEL</li><li>Rocky Linux</li><li>Proxmox VE</li><li>Docker</li><li>Podman</li><li>osTicket</li><li>Nextcloud</li><li>Windows Server</li><li>Active Directory</li><li>iDRAC / RAID</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-network-wired"></i> Networking</h3>
+<ul class="chips">
+<li>MikroTik RouterOS</li><li>Cisco</li><li>PLANET</li><li>TCP/IP</li><li>VLANs</li><li>WireGuard</li><li>DHCP</li><li>PtP links</li><li>Network cabling</li><li>Network diagramming</li><li>Supermicro SONiC</li><li>RustDesk</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-wifi"></i> WiFi</h3>
+<ul class="chips">
+<li>Cambium / cnMaestro</li><li>Ruijie Reyee</li><li>Grandstream</li><li>Mesh</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-chart-line"></i> Monitoring</h3>
+<ul class="chips">
+<li>Zabbix</li><li>SNMP</li><li>Dashboards</li><li>Telegram alerts</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-video"></i> Video surveillance</h3>
+<ul class="chips">
+<li>CCTV</li><li>NVR</li><li>HikCentral</li><li>Hikvision</li><li>Bosch</li><li>Axis</li><li>i-PRO</li><li>Axxon One</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-headset"></i> Support</h3>
+<ul class="chips">
+<li>POS</li><li>UPS and regulators</li><li>Hardware and software</li><li>Help Desk</li><li>AnyDesk</li><li>RustDesk</li><li>Electrical wiring checks</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-gears"></i> Service management</h3>
+<ul class="chips">
+<li>ITSM</li><li>ITIL 4</li><li>Inventory</li><li>Quotes</li>
+</ul>
+</div>
+<div class="grupo">
+<h3><i class="fa-solid fa-code"></i> Development</h3>
+<ul class="chips">
+<li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>Git and GitHub</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>PWA / Android</li>
+</ul>
+</div>
+</div>
+<p class="competencias"><strong>Soft skills:</strong> Problem solving · Communication · Teamwork · Leadership</p>
+</section>
+<section id="certificaciones">
+<h2>Courses and certifications</h2>
+<div class="certs">
+<button class="cert clicable" data-img="../img/certificados/itil-v4.jpg" data-titulo="ITIL 4 Foundations" type="button">
+<i class="fa-solid fa-gears cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">ITIL 4 Foundations</span>
+<span class="lugar">icorp Academy · imAware</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> October 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<button class="cert clicable" data-img="../img/certificados/itsm.jpg" data-titulo="ITSM: Basic Concepts" type="button">
+<i class="fa-solid fa-headset cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">ITSM: Basic Concepts</span>
+<span class="lugar">icorp Academy · icorp Essentials</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> June 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<button class="cert clicable" data-img="../img/certificados/sgsi.jpg" data-titulo="ISMS Fundamentals" type="button">
+<i class="fa-solid fa-shield-halved cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">ISMS Fundamentals</span>
+<span class="lugar">icorp Academy · icorp Essentials</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> May 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<button class="cert clicable" data-img="../img/certificados/troubleshooting.jpg" data-titulo="Troubleshooting: event resolution" type="button">
+<i class="fa-solid fa-magnifying-glass cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">Troubleshooting: event resolution</span>
+<span class="lugar">icorp Academy · icorp Essentials</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> June 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<button class="cert clicable" data-img="../img/certificados/project-management.jpg" data-titulo="Project Management @ icorp" type="button">
+<i class="fa-solid fa-list-check cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">Project Management @ icorp</span>
+<span class="lugar">icorp Academy · imAware</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> June 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<button class="cert clicable" data-img="../img/certificados/inteligencia-emocional.jpg" data-titulo="Emotional Intelligence" type="button">
+<i class="fa-solid fa-brain cert-icono"></i>
+<span class="cert-texto">
+<span class="cert-titulo">Emotional Intelligence</span>
+<span class="lugar">icorp Academy · icorp Essentials</span>
+<span class="fecha"><i class="fa-regular fa-calendar"></i> June 2025</span>
+<span class="ver"><i class="fa-solid fa-eye"></i> View certificate</span>
+</span>
+</button>
+<article class="cert">
+<i class="fa-solid fa-helicopter cert-icono"></i>
+<div>
+<h3>PIPB course — Drone operator</h3>
+<p class="lugar">DJI Mavic 4 Pro operation</p>
+</div>
+</article>
+</div>
+</section>
+<section id="proyectos">
+<h2>Personal projects</h2>
+<p class="nota">Projects I build on my own to learn and solve my own needs.</p>
+<div class="tarjetas">
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Homelab" class="captura" data-img="../img/personales/homelab.svg" data-titulo="Homelab" type="button">
+<img alt="Illustrative diagram: Homelab" loading="lazy" src="../img/personales/homelab.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Homelab</h3>
+<p>24/7 home server built from a 2010 PC that was headed for the trash, running several containerized services.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Hosts my photo and file cloud, cameras, password manager, music and a game server, with remote access over VPN.</dd></div>
+<div><dt>Why</dt><dd>To avoid paid clouds, keep control of my data and practice server administration in a real environment.</dd></div>
+<div><dt>Result</dt><dd>Services running around the clock with automatic backups, firewall and secure access even though my ISP uses CGNAT.</dd></div>
+<div><dt>Learned</dt><dd>Docker Compose, Linux, LVM, firewalls, VPNs, tunnels and sizing services on little RAM.</dd></div>
+</dl>
+<ul class="chips chico"><li>Ubuntu Server</li><li>Docker</li><li>Tailscale</li><li>restic</li><li>ufw</li></ul>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Homelab Control" class="captura" data-img="../img/personales/homelab-control.svg" data-titulo="Homelab Control" type="button">
+<img alt="Illustrative diagram: Homelab Control" loading="lazy" src="../img/personales/homelab-control.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Homelab Control</h3>
+<p>Installable web app and Android APK to monitor and control the homelab from my phone.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Shows live status of containers, disk, RAM, temperature and backups; alerts my phone when something fails and allows password-protected reboot or shutdown.</dd></div>
+<div><dt>Why</dt><dd>Checking the server over SSH from a phone was slow, and failures were only noticed once a service stopped loading.</dd></div>
+<div><dt>Result</dt><dd>The whole homelab on one screen, with automatic alerts and safe power control.</dd></div>
+<div><dt>Learned</dt><dd>APIs, PWAs, building APKs with GitHub Actions and designing controls with confirmation and lockout.</dd></div>
+</dl>
+<ul class="chips chico"><li>PWA</li><li>Android</li><li>Python</li><li>GitHub Actions</li><li>ntfy</li></ul>
+<p class="privado"><i class="fa-solid fa-lock"></i> Private repository</p>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Homelab Music" class="captura" data-img="../img/personales/homelab-music.svg" data-titulo="Homelab Music" type="button">
+<img alt="Illustrative diagram: Homelab Music" loading="lazy" src="../img/personales/homelab-music.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Homelab Music</h3>
+<p>My own ad-free streaming app for my music collection, hosted on the homelab.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Plays my library on my phone, detects and fixes title, artist, album and cover art, and includes an equalizer, lyrics, playlists and stats.</dd></div>
+<div><dt>Why</dt><dd>I wanted to listen to my own music without ads or subscriptions, with features built for me.</dd></div>
+<div><dt>Result</dt><dd>An app on my phone that updates itself from GitHub, serving a library of over 150 GB.</dd></div>
+<div><dt>Learned</dt><dd>Integration with Navidrome (Subsonic), MusicBrainz/AcoustID, web audio and automated deployment.</dd></div>
+</dl>
+<ul class="chips chico"><li>Navidrome</li><li>Flask</li><li>PWA</li><li>Android</li><li>GitHub Actions</li></ul>
+<p class="privado"><i class="fa-solid fa-lock"></i> Private repository</p>
+</article>
+<article class="tarjeta laboral">
+<button aria-label="View diagram: Recordatorios (Reminders)" class="captura" data-img="../img/personales/recordatorios.svg" data-titulo="Recordatorios (Reminders)" type="button">
+<img alt="Illustrative diagram: Recordatorios (Reminders)" loading="lazy" src="../img/personales/recordatorios.svg"/>
+<span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+</button>
+<h3>Recordatorios (Reminders)</h3>
+<p>My own Android app to organize work and personal tasks.</p>
+<dl class="ficha">
+<div><dt>What it does</dt><dd>Separates work and personal reminders, rings at the set time and creates recurring tasks from templates.</dd></div>
+<div><dt>Why</dt><dd>Common apps didn't separate work and personal life well, or have the templates I use every day.</dd></div>
+<div><dt>Result</dt><dd>A daily tool improved in phases based on real use.</dd></div>
+<div><dt>Learned</dt><dd>Android development, alarms and notifications, and phased planning.</dd></div>
+</dl>
+<ul class="chips chico"><li>Android</li></ul>
+</article>
+</div>
+</section>
+<section id="escolares">
+<h2>School projects</h2>
+<p class="nota">Exercises from my Web Programming course and university projects (in Spanish).</p>
+<div class="tarjetas compacto" id="escolares-lista">
+<article class="tarjeta">
+<h3>Addition in JavaScript</h3>
+<p>First program: adds two numbers using the DOM.</p>
+<a class="btn btn-chico" href="../Proyectos/p1/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>Basic calculator</h3>
+<p>Addition, subtraction, multiplication and division in JavaScript.</p>
+<a class="btn btn-chico" href="../Proyectos/p2/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>Bootstrap page</h3>
+<p>Sample company site built with Bootstrap 4.</p>
+<a class="btn btn-chico" href="../Proyectos/p3/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>Web search</h3>
+<p>Search form built with HTML and CSS.</p>
+<a class="btn btn-chico" href="../Proyectos/pb/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>jQuery example</h3>
+<p>Events and form validation with jQuery Validate.</p>
+<a class="btn btn-chico" href="../Proyectos/pjquery/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>Hamburguesas El Rey (burger shop)</h3>
+<p>Unit 2 exam: restaurant website with Bootstrap.</p>
+<a class="btn btn-chico" href="../Proyectos/pexamenu2/index.html">View demo</a>
+</article>
+<article class="tarjeta">
+<h3>Line-following car</h3>
+<p>Design and programming of a line-following car with Arduino and an integrated circuit.</p>
+<a class="btn btn-chico" href="../Proyectos/pseguidor/index.html">Learn more</a>
+</article>
+<article class="tarjeta">
+<h3>Other projects</h3>
+<p>Smart shoes, smart parking and various projects with sensors and Arduino.</p>
+</article>
+</div>
+<button aria-controls="escolares-lista" aria-expanded="false" class="btn btn-sec btn-mas" data-mas="Show all school projects" data-menos="Show less" id="ver-escolares" type="button"><i class="fa-solid fa-chevron-down"></i> <span>Show all school projects</span></button>
+</section>
+<section id="educacion">
+<h2>Education &amp; languages</h2>
+<div class="linea">
+<article class="item">
+<h3>B.S. in Computer Systems Engineering</h3>
+<p class="lugar">Instituto Tecnológico de Matamoros · 2016 – 2021</p>
+</article>
+<article class="item">
+<h3>Technical high school (Programming)</h3>
+<p class="lugar">CBTis 189, Matamoros · 2013 – 2016</p>
+</article>
+</div>
+<div class="idiomas">
+<div class="idioma"><i class="fa-solid fa-language"></i><div><strong>Spanish</strong><span>Native</span></div></div>
+<div class="idioma"><i class="fa-solid fa-language"></i><div><strong>English</strong><span>Intermediate (B1)</span></div></div>
+</div>
+</section>
+<section id="contacto">
+<h2>Contact</h2>
+<ul class="contacto">
+<li><a href="mailto:ingreycastillo7@gmail.com"><i class="fa-solid fa-envelope"></i> ingreycastillo7@gmail.com</a></li>
+<li><a href="https://github.com/Rey-castillo" rel="noopener" target="_blank"><i class="fa-brands fa-github"></i> github.com/Rey-castillo</a></li>
+<li><i class="fa-solid fa-location-dot"></i> Matamoros, Tamaulipas, Mexico</li>
+</ul>
+</section>
+<footer>© <span id="anio"></span> Alejandro Rey Castillo Saldaña</footer>
+</main>
+<a aria-label="Back to top" class="arriba" href="#inicio" id="arriba"><i class="fa-solid fa-arrow-up"></i></a>
+<dialog class="visor" id="visor">
+<div class="visor-cabecera">
+<h3 id="visor-titulo"></h3>
+<button aria-label="Close" class="visor-cerrar" type="button">×</button>
+</div>
+<img alt="" id="visor-img" src="../"/>
+</dialog>
+<script>
+        document.getElementById('anio').textContent = new Date().getFullYear();
+        const btn = document.querySelector('.menu-btn');
+        const menu = document.getElementById('menu');
+        btn.addEventListener('click', () => {
+            const abierto = menu.classList.toggle('abierto');
+            btn.setAttribute('aria-expanded', abierto);
+        });
+        menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            menu.classList.remove('abierto');
+            btn.setAttribute('aria-expanded', false);
+        }));
+        const visor = document.getElementById('visor');
+        const visorImg = document.getElementById('visor-img');
+        document.querySelectorAll('[data-img]').forEach(c => c.addEventListener('click', () => {
+            visorImg.src = c.dataset.img;
+            visorImg.alt = c.dataset.titulo;
+            document.getElementById('visor-titulo').textContent = c.dataset.titulo;
+            visor.showModal();
+        }));
+        visor.querySelector('.visor-cerrar').addEventListener('click', () => visor.close());
+        visor.addEventListener('click', e => { if (e.target === visor) visor.close(); });
+        // Ver todos los proyectos escolares
+        const verEsc = document.getElementById('ver-escolares');
+        const listaEsc = document.getElementById('escolares-lista');
+        verEsc.addEventListener('click', () => {
+            const abierto = listaEsc.classList.toggle('abierto');
+            verEsc.setAttribute('aria-expanded', abierto);
+            verEsc.querySelector('span').textContent = abierto ? verEsc.dataset.menos || 'Ver menos' : verEsc.dataset.mas || 'Ver todos los proyectos escolares';
+            verEsc.querySelector('i').className = abierto ? 'fa-solid fa-chevron-up' : 'fa-solid fa-chevron-down';
+        });
+
+        // Menú: resaltar la sección visible
+        const enlaces = [...document.querySelectorAll('.menu a')];
+        const secciones = enlaces.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+        const marcar = () => {
+            let actual = secciones[0];
+            for (const sec of secciones) if (sec.getBoundingClientRect().top <= 140) actual = sec;
+            enlaces.forEach(a => a.classList.toggle('activo', a.getAttribute('href') === '#' + actual.id));
+            document.getElementById('arriba').classList.toggle('visible', window.scrollY > 600);
+        };
+        window.addEventListener('scroll', marcar, { passive: true });
+        marcar();
+        // Modo claro / oscuro
+        const btnTema = document.getElementById('tema');
+        const pintarTema = () => {
+            const oscuro = document.documentElement.getAttribute('data-tema') === 'oscuro';
+            btnTema.querySelector('span').textContent = oscuro ? '☀' : '☾';
+            btnTema.setAttribute('aria-label', oscuro ? (btnTema.dataset.claro || 'Cambiar a modo claro') : (btnTema.dataset.oscuro || 'Cambiar a modo oscuro'));
+        };
+        btnTema.addEventListener('click', () => {
+            const nuevo = document.documentElement.getAttribute('data-tema') === 'oscuro' ? 'claro' : 'oscuro';
+            document.documentElement.setAttribute('data-tema', nuevo);
+            try { localStorage.setItem('tema', nuevo); } catch (e) {}
+            pintarTema();
+        });
+        pintarTema();
+    </script>
+</body>
+</html>

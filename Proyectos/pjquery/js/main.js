@@ -1,25 +1,22 @@
-$(document).ready(function(){
-    //botos saludo
-    $("#btn1").on('click', function(){
-        let saludo="Hola "+ $("#nombre").val();
-        alert(saludo);
+$(document).ready(function () {
+    // Saludo con alerta
+    $("#btn1").on("click", function () {
+        alert("Hola " + ($("#saludoNombre").val() || "visitante"));
     });
-    //boton mensaje
-    $("#btn2").on('click', function(){
-        let saludo="Hola "+ $("#nombre").val();
-        $("#mensaje").html(saludo);
+
+    // Saludo dentro de la página
+    $("#btn2").on("click", function () {
+        $("#mensaje").text("Hola " + ($("#saludoNombre").val() || "visitante"));
     });
-    //boton formulario
+
+    // Validación del formulario
     $("#form1").validate({
-        lang:'es',
-        rules:{
-            nombre:{
-                required:true
-            },
-            edad:{
-                required:true,
-                number:true
-            }
+        rules: {
+            nombre: { required: true },
+            edad: { required: true, digits: true, range: [1, 120] }
+        },
+        submitHandler: function (form) {
+            alert("Formulario válido. ¡Gracias, " + $("#nombre").val() + "!");
         }
     });
 });
